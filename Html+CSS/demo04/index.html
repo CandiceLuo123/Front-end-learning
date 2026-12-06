@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="handleClick()">点击按钮</button>
+    <input type="text" onfocus="focus_event()" onblur="blur_event()" placeholder="点击输入框">
+<script>
+function handleClick() {
+  alert('点击');
+}
+</script>
+
+  <script>
+function blur_event() {
+  console.log('失去焦点');
+}
+</script> 
+<script>
+  function focus_event() {
+    console.log('得到焦点');
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: #050505;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #c5a880;
+}
+
+#three-canvas {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#start-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 1s ease;
+}
+
+.modal-content {
+  background: linear-gradient(145deg, #1a1a1a, #2a2a2a);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid #c5a880;
+  box-shadow: 0 0 30px rgba(197, 168, 128, 0.3);
+  text-align: center;
+  max-width: 90%;
+  width: 400px;
+}
+
+.modal-title {
+  font-size: 2rem;
+  color: #c5a880;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.modal-text {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  position: relative;
+}
+
+.btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  outline: none;
+}
+
+.btn-accept {
+  background: linear-gradient(45deg, #d4af37, #c5a880);
+  color: #000;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+}
+
+.btn-accept:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.8);
+}
+
+.btn-reject {
+  background: #333;
+  color: #888;
+  border: 1px solid #555;
+}
+
+#christmas-text {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Brush Script MT', cursive;
+  font-size: 4rem;
+  background: linear-gradient(to bottom, #fff, #c5a880);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(197, 168, 128, 0.5);
+  z-index: 10;
+  opacity: 0;
+  pointer-events: none;
+  text-align: center;
+  width: 100%;
+}
+
+.fade-in {
+  animation: fadeInText 3s forwards ease-in-out;
+  animation-delay: 1s;
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translate(-50%, -30%); }
+  100% { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.loading {
+  color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+}
+
+@media (max-width: 600px) {
+  .modal-content { width: 90%; padding: 20px; }
+  .modal-title { font-size: 1.5rem; }
+  #christmas-text { font-size: 2.5rem; top: 10%; }
+}

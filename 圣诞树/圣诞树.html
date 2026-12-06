@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎄 圣诞树 🎄</title>
+  <link rel="stylesheet" href="圣诞树.css">
+</head>
+
+<body>
+  <div class="loading">加载中...</div>
+  <canvas id="three-canvas"></canvas>
+  <div id="start-modal">
+    <div class="modal-content">
+      <div class="modal-title">🎁 圣诞礼物</div>
+      <p class="modal-text">叮咚！你有一份来自圣诞老人的专属礼物，是否查收？</p>
+      <div class="btn-group" id="btn-container">
+        <button class="btn btn-reject" id="btn-no">残忍拒绝</button>
+        <button class="btn btn-accept" id="btn-yes">开心收下</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="christmas-text">Merry Christmas</div>
+  <audio id="christmas-music" loop>
+    <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Dott/This_Christmas/Dott_-_01_-_This_Christmas.mp3" type="audio/mpeg">
+    您的浏览器不支持音频元素。
+  </audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/examples/js/postprocessing/EffectComposer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/examples/js/postprocessing/RenderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/examples/js/postprocessing/ShaderPass.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/examples/js/shaders/CopyShader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.115.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+
+  <script src="圣诞树.js"></script>
+</body>
+</html>
